@@ -138,3 +138,73 @@ A curated showcase of shit-hot web design with a less-is-more bent.
 
 [EMPTY STATES](http://emptystat.es/)  
 A collection of UI examples that showcase 'empty states' in clever and delightful ways.
+
+----
+
+## Style Guides
+
+>“Sometimes we can be so focused on getting the site ready and live, that we lose sight of what happens after it’s launched, and how it’s going to be maintained. A simple web style guide can make all the difference.”  
+> ***Anna Debenham***
+
+[SALESFORCE](http://sfdc-styleguide.herokuapp.com/)  
+The Salesforce styleguide is particularly impressive and features extensive, interactive documentation.
+
+[MAPBOX](https://www.mapbox.com/base/)  
+The Mapbox styleguide is an internal guide & code repository for designing and coding at Mapbox. Includes a detailed grid sysytem, a robust icon system, and much more.
+
+[LONELY PLANET](http://rizzo.lonelyplanet.com/styleguide/design-elements/)
+The Lonely Planet styleguide is a top-notch example of what a styleguide should be: thorough, utilitarian, easy to navigate and downright obssesed with every detail.
+
+[A MAINTAINABLE STYLE GUIDE](http://ianfeather.co.uk/a-maintainable-style-guide/)  
+An overview on the making of Lonely Planet style guide, which focuses on reducing complexity and increasing reusability.
+
+[FRONT-END STYLE GUIDES](http://24ways.org/2011/front-end-style-guides/)  
+An oldie-but-goodie by Anna Debenham on benefits of front-end style guides, as well as some great examples.
+
+[UBER BRAND GUIDELINES](http://brand.uber.com/)  
+An extensive collection of brand guidelines that reference a set of values, attributes, and artwork that reflects the spirit of Uber.
+
+[LIGHTNING DESIGN SYSTEM](http://www.lightningdesignsystem.com/)  
+An awesome design system created by Salesforce for Visualforce pages and Lightning apps and components.
+
+[MOZILLA](http://www.mozilla.org/en-US/styleguide/)  
+The Mozilla styleguide provides tools and resources to bring together all it's brands and to help define their visual and stylistic elements.
+
+[FONTSHOP](http://next.fontshop.com/styleguide/)  
+A beautifully designed styleguide from FontShop. Sections are categorized by globals, objects and modules. A personal favorite.
+
+[STARBUCKS](http://www.starbucks.com/static/reference/styleguide/)  
+A simple yet comprehensive style guide by Starbucks which documents simple styling in additional to various layout conventions.
+
+[DESIGN SYSTEMS: BUILDING FOR THE FUTURE](http://css-tricks.com/design-systems-building-future/)  
+A walkthrough by Ara Abcarians on the process and advantages of building a design system for your web projects.
+
+[IBM DESIGN LANGUAGE](http://www.ibm.com/design/language/)  
+An amazing 'living language' guide by IBM which consist of a visual framework, resources and inspiration for making delightful products and enlightening experiences.
+
+[MAILCHIMP CONTENT STYLEGUIDE](http://styleguide.mailchimp.com/)  
+An excellent example of a content style guide, organized by topic based on the types of content that they publish.
+
+[U.S. WEB DESIGN STANDARDS](https://playbook.cio.gov/designstandards/)  
+Open source UI components and visual style guide to create consistency and beautiful user experiences across U.S. federal government websites.
+
+[CODE FOR AMERICA](http://style.codeforamerica.org/)  
+The Code for America styleguide is intended to help anyone involved with communications for Code for America and its affiliate programs. Well documented and thorough.
+
+[MAILCHIMP](http://ux.mailchimp.com/patterns/)  
+The MailChimp Pattern Library is a byproduct of Mailchimp's move to a responsive, nimble, and intuitive app. Simple and efficient.
+
+[YELP](http://www.yelp.com/styleguide)  
+The Yelp styleguide is a resource for designers, product managers, and developers, providing a common language around Yelp’s UI patterns
+
+[CREATING STYLE GUIDES](http://alistapart.com/article/creating-style-guides)  
+Susan Robertson goes into detail on A List Apart regarding what a style guide is, why you should adopt one, and steps to building and maintaining it.
+
+[STYLE GUIDE PODCAST](http://styleguides.io/podcast/)  
+An excellent small batch series of interviews on Style Guides, hosted by Anna Debenham and Brad Frost.
+
+[ATLASSIAN DESIGN](https://design.atlassian.com/latest/)  
+A robust collection of principles, guidelines and assets for designing and building awesome Atlassian experiences.
+
+[NC.GOV STYLE GUIDE](http://digitalstyle.nc.gov/)  
+A living style guide that documents both markup and appearance for folks interested in writing code for NC.gov.
